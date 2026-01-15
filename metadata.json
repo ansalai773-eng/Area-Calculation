@@ -1,0 +1,5 @@
+{
+  "name": "TowerForge AI",
+  "description": "A parametric architectural conceptualizer for tower massing. optimize floor plates based on FAR, grid, and plot constraints with AI-assisted analysis.",
+  "requestFramePermissions": []
+}
